@@ -2,4 +2,5 @@
 @use 'utils/mixins';
 @use 'base/reset';
 @use 'base/typography';
-@use 'layout/header';
+@use 'header/header';
+@use 'header/navigation';
