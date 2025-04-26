@@ -1,5 +1,5 @@
-@use 'utils/variables';
-@use 'utils/mixins';
+@use 'utils/variables' as v;
+@use 'utils/mixins' as m;
 @use 'base/reset';
 @use 'base/typography';
 @use 'header/header';
