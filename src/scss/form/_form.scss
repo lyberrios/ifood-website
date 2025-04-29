@@ -1,0 +1,63 @@
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.form {
+    &__grid {
+        @include m.tablet {
+            @include m.grid(2, v.$separation);
+        }
+    }
+    &__content {
+        background-color: v.$primary;
+        padding: v.$separation;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    &__heading {
+        color: v.$white;
+        text-align: center;
+        font-size: 3rem;
+    }
+
+    &__field {
+        margin-bottom: 1rem;
+    }
+
+    &__label {
+        display: block;
+        text-transform: uppercase;
+        margin: 1rem 0;
+        color: v.$white;
+        font-size: 1.5rem;
+    }
+
+    &__input {
+        width: 100%;
+        padding: 1.5rem;
+        border: none;
+    }
+
+    &__submit {
+        @include m.boton(v.$secondary, v.$white);
+
+        @include m.tablet {
+            width: 100%;
+        }
+    }
+
+    &__image-container {
+        margin-top: v.$separation;
+        display: flex;
+        justify-content: center;
+    }
+
+    &__image {
+        width: 30rem;
+
+        @include m.desktop {
+            width: 100%;
+        }
+    }
+}
