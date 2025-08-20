@@ -34,3 +34,12 @@ a {
   text-decoration: none;
   color: inherit;
 }
+
+.container-form {
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 2rem;
+  align-items: center;
+  justify-content: space-between;
+  height: 100vh;
+}

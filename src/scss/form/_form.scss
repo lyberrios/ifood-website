@@ -1,5 +1,7 @@
 @use '../utils/variables' as v;
 @use '../utils/mixins' as m;
+@use '../utils/animations' as a;
+
 
 .form {
     &__grid {
@@ -60,4 +62,5 @@
             width: 100%;
         }
     }
+    
 }

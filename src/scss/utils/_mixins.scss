@@ -1,6 +1,7 @@
 @use 'sass:color';
 @use 'variables' as v;
 
+
 @mixin phone {
     @media (min-width: v.$phone){
         @content;
@@ -51,3 +52,6 @@
     }
 }
 
+@mixin fadeInUp($duration: 0.8s, $delay: 0s) {
+  animation: fadeInUp $duration ease-out $delay forwards;
+}
