@@ -1,0 +1,36 @@
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.instructions{
+    margin-top: 3rem;
+    &__wave{
+        margin-bottom: -1px;
+    }
+    
+    &__content{
+        background-color: v.$primary;
+    }
+
+    &__heading{
+        text-align: center;
+        color: v.$white;
+        font-size: 3rem;
+
+        &--description{
+            font-size: 1.8rem;
+            display: block;
+        }
+    }
+
+    &__grid{
+        @include m.tablet{
+            @include m.grid(3, v.$separation);
+        }
+    }
+    &__img{
+        transition: transform 300ms ease-in-out;
+        &:hover{
+            transform: rotate(-5deg) scale(1.1);
+        }
+    }
+}
