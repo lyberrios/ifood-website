@@ -1,0 +1,37 @@
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+
+.store{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    &__grid{
+        @include m.grid(2, 2rem);
+    }
+
+    &__heading, 
+    &__text{
+        color: v.$secondary;
+        text-align: center;
+      
+    }
+    &__heading{
+        
+        font-size: 3rem;
+        margin: 2rem 0 0 0;
+    }
+
+    &__text{
+        font-size: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    &__link{
+        transition: transform 0.3s ease;
+        &:hover{
+            transform: scale(1.1);
+        }
+    }
+}
