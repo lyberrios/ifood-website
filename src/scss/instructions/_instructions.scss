@@ -2,6 +2,7 @@
 @use '../utils/mixins' as m;
 
 .instructions{
+
     margin-top: 3rem;
     &__wave{
         margin-bottom: -1px;
@@ -21,16 +22,26 @@
             display: block;
         }
     }
-
+    
     &__grid{
+         max-width: 120rem;
+         margin: 0 auto;
+        padding: 2rem;
         @include m.tablet{
             @include m.grid(3, v.$separation);
         }
     }
     &__img{
+         width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
         transition: transform 300ms ease-in-out;
         &:hover{
             transform: rotate(-5deg) scale(1.1);
         }
+        @include m.phone {
+        max-width: 40rem;
+  }
     }
 }

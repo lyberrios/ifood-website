@@ -1,0 +1,23 @@
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.favorites{
+    background-color: v.$lightgray;
+    padding: v.$separation 0;
+
+
+    &__heading{
+        text-align: center;
+        color: v.$secondary;
+        font-size: 3rem;
+    }
+
+    &__grid{
+        max-width: 110rem;
+        margin: 0 auto;
+  
+        @include m.tablet{
+            @include m.grid(2, 4rem);
+        }
+    }
+}

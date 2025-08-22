@@ -9,3 +9,5 @@
 @use 'layout/main';
 @use 'instructions';
 @use 'testimonials';
+@use '/src/scss/favorites/favorites';
+@use 'favorites/favorite';
