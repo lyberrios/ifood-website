@@ -3,21 +3,21 @@
 
 
 @mixin phone {
-    @media (min-width: v.$phone){
+    @media (min-width: v.$phone) {
         @content;
     }
 
 }
 
 @mixin desktop {
-    @media (min-width: v.$desktop){
+    @media (min-width: v.$desktop) {
         @content;
     }
 
 }
 
-@mixin tablet{
-    @media (min-width: v.$tablet){
+@mixin tablet {
+    @media (min-width: v.$tablet) {
         @content;
     }
 
@@ -31,27 +31,36 @@
     gap: $space;
 }
 
-@mixin boton($color, $text){
+@mixin boton($color, $text) {
     background-color: $color;
     font-size: 1.25rem;
     padding: 1.2rem 3rem;
     border-radius: 1rem;
     font-weight: 800;
     display: block;
-    width: 100%;
+    width: auto;
     text-align: center;
     color: $text;
     text-decoration: none;
     transition: background-color 0.3s ease-in-out;
     border: none;
-    
-    &:hover{
+
+    &:hover {
         cursor: pointer;
         background-color: color.adjust($color, $lightness: -10%);
 
     }
+
+    @include phone {
+        width: 100%;
+    }
+    @include tablet {
+    
+    width: auto;
+    display: inline-block;
+  }
 }
 
 @mixin fadeInUp($duration: 0.8s, $delay: 0s) {
-  animation: fadeInUp $duration ease-out $delay forwards;
+    animation: fadeInUp $duration ease-out $delay forwards;
 }
